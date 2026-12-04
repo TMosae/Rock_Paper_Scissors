@@ -37,7 +37,7 @@ Use code with caution.
 
 ### Example Gameplay
 
-text
+### text
 Welcome to Rock, Paper, Scissors! First to 2 wins (Best of 3).
 
 Enter rock, paper, or scissors: rock
